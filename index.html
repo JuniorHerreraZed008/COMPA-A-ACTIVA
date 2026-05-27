@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=5.0"/>
+  <meta name="theme-color" content="#4C1D95"/>
+  <meta name="description" content="Compañía Activa — Entorno digital inclusivo para adultos mayores de Bolivia."/>
+  <title>Compañía Activa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link rel="stylesheet" href="css/landing.css"/>
+  <link rel="stylesheet" href="css/register.css"/>
+  <link rel="stylesheet" href="css/dashboard.css"/>
+  <link rel="stylesheet" href="css/responsive.css"/>
+  <link rel="stylesheet" href="css/payment.css"/>
+</head>
+<body>
+
+<!-- ╔══════════════════════════════════╗
+     ║  PANTALLA 1 — LANDING           ║
+     ╚══════════════════════════════════╝ -->
+<div id="screen-welcome" class="screen active">
+
+  <nav class="lp-nav">
+    <div class="lpn-brand" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+      <div class="lpn-logo"><svg viewBox="0 0 48 48" fill="none"><path d="M14 18h20M14 24h14M14 30h17" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="34" cy="14" r="6" fill="#4ADE80"/><path d="M31.5 14l2 2 3.5-3.5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <span class="lpn-name">COMPAÑÍA ACTIVA</span>
+    </div>
+    <div class="lpn-links">
+      <button class="lpn-link" onclick="document.getElementById('sec-about').scrollIntoView({behavior:'smooth'})">Nosotros</button>
+      <button class="lpn-link" onclick="document.getElementById('sec-feat').scrollIntoView({behavior:'smooth'})">Funciones</button>
+      <button class="lpn-link" onclick="document.getElementById('sec-stats').scrollIntoView({behavior:'smooth'})">Estadísticas</button>
+    </div>
+    <div class="lpn-actions">
+      <button class="lpn-btn-login" onclick="showScreen('screen-login')">Iniciar sesión</button>
+      <button class="lpn-btn-reg"   onclick="showScreen('screen-register')">Crear cuenta gratis</button>
+    </div>
+  </nav>
+
+  <!-- HERO: Misión | Centro | Visión -->
+  <section class="lp-hero">
+
+    <!-- Tarjeta MISIÓN (izquierda) -->
+    <div class="hero-mv-card mision">
+      <span class="hmc-icon">🎯</span>
+      <div class="hmc-badge m">Misión</div>
+      <h3 class="hmc-title">Nuestro propósito diario</h3>
+      <p class="hmc-text">Brindar a los adultos mayores un entorno digital inclusivo, seguro y accesible que optimice su calidad de vida mediante la vinculación laboral adaptada, la estimulación cognitiva y la socialización activa.</p>
+    </div>
+
+    <!-- CENTRO -->
+    <div class="hero-center">
+      <div class="lph-tag">🌟 Plataforma digital para adultos mayores de 50 años</div>
+      <h1 class="lph-title">Bienvenido a<br><em>Compañía Activa</em></h1>
+      <p class="lph-sub">Un entorno digital inclusivo, seguro y accesible que optimiza tu calidad de vida a través de oportunidades laborales, estimulación cognitiva y socialización activa.</p>
+      <div class="lph-chips">
+        <div class="lph-chip">💼 Empleo flexible</div>
+        <div class="lph-chip">🧩 Juegos mentales</div>
+        <div class="lph-chip">🎬 Entretenimiento</div>
+        <div class="lph-chip">👥 Comunidad activa</div>
+      </div>
+      <div class="lph-actions">
+        <button class="lph-btn-main" onclick="showScreen('screen-register')">Crear mi cuenta gratis →</button>
+        <button class="lph-btn-sec"  onclick="document.getElementById('sec-about').scrollIntoView({behavior:'smooth'})">Conocer más ↓</button>
+      </div>
+      <p class="lph-note">🔒 Solo para personas de 50 años o más · Registro 100% gratuito · Bolivia</p>
+      <div class="lph-scroll"><div class="lph-line"></div><span>Desliza</span></div>
+    </div>
+
+    <!-- Tarjeta VISIÓN (derecha) -->
+    <div class="hero-mv-card vision">
+      <span class="hmc-icon">🌎</span>
+      <div class="hmc-badge v">Visión</div>
+      <h3 class="hmc-title">Hacia dónde nos dirigimos</h3>
+      <p class="hmc-text">Ser la aplicación móvil líder en Latinoamérica en el ámbito del bienestar integral, la inclusión digital y el fomento del envejecimiento activo y productivo de los adultos mayores.</p>
+    </div>
+
+  </section>
+
+  <!-- CARACTERÍSTICAS -->
+  <section class="lp-features" id="sec-feat">
+    <div style="max-width:1100px;margin:0 auto">
+      <div class="lps-label">Lo que ofrecemos</div>
+      <h2 class="lps-title">Todo lo que necesitas en un solo lugar</h2>
+      <p class="lps-desc">Cuatro módulos diseñados para el bienestar, la productividad y la conexión de los adultos mayores de Bolivia.</p>
+      <div class="feat-grid">
+        <div class="feat-card"><div class="feat-ico" style="background:#EDE9FE">💼</div><h4>Oportunidades Laborales</h4><p>Empleos flexibles adaptados a tu experiencia. Trabaja medio tiempo, por horas o de forma independiente desde casa.</p></div>
+        <div class="feat-card"><div class="feat-ico" style="background:#DBEAFE">🧩</div><h4>Juegos Mentales</h4><p>Sudoku, sopa de letras, memoria y rompecabezas para mantener tu mente activa y ganar rachas diarias.</p></div>
+        <div class="feat-card"><div class="feat-ico" style="background:#FCE7F3">🎬</div><h4>Entretenimiento</h4><p>Talleres de cocina, ejercicios suaves, cultura boliviana y tecnología básica para aprender disfrutando.</p></div>
+        <div class="feat-card"><div class="feat-ico" style="background:#D1FAE5">👥</div><h4>Comunidad y Amistades</h4><p>Busca personas, envía solicitudes y chatea con nuevos amigos de toda Bolivia en tiempo real.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTADÍSTICAS -->
+  <section class="lp-stats" id="sec-stats">
+    <h2>Una comunidad que crece cada día</h2>
+    <p>Adultos mayores de Bolivia y Latinoamérica ya forman parte de Compañía Activa</p>
+    <div class="stat-row">
+      <div class="stat-item"><div class="si-num">10,000+</div><div class="si-lbl">Usuarios activos</div></div>
+      <div class="stat-item"><div class="si-num">500+</div><div class="si-lbl">Empleos publicados</div></div>
+      <div class="stat-item"><div class="si-num">50+</div><div class="si-lbl">Talleres al mes</div></div>
+      <div class="stat-item"><div class="si-num">9</div><div class="si-lbl">Departamentos de Bolivia</div></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="lp-cta" id="sec-about">
+    <h2>¿Listo para comenzar tu nueva etapa activa?</h2>
+    <p>Regístrate gratis hoy y forma parte de la comunidad digital más activa para adultos mayores de Bolivia. Sin complicaciones, sin costo inicial.</p>
+    <div class="lp-cta-btns">
+      <button class="lp-cta-main" onclick="showScreen('screen-register')">Crear mi cuenta gratis →</button>
+      <button class="lp-cta-sec"  onclick="showScreen('screen-login')">Ya tengo cuenta</button>
+    </div>
+    <div class="lp-trust">
+      <div class="trust-item"><span>🔒</span><span>Plataforma segura</span></div>
+      <div class="trust-item"><span>📱</span><span>100% responsivo</span></div>
+      <div class="trust-item"><span>🇧🇴</span><span>Hecho para Bolivia</span></div>
+      <div class="trust-item"><span>♿</span><span>Diseño accesible</span></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="lp-footer">
+    <div class="lpf-grid">
+      <div>
+        <div class="lpf-logo">
+          <div class="lpf-logo-ico"><svg viewBox="0 0 48 48" fill="none"><path d="M14 18h20M14 24h14M14 30h17" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="34" cy="14" r="6" fill="#4ADE80"/><path d="M31.5 14l2 2 3.5-3.5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div><div class="lpf-logo-name">COMPAÑÍA ACTIVA</div><span class="lpf-logo-tag">Activos hoy, mejores siempre</span></div>
+        </div>
+        <p class="lpf-desc">Plataforma digital que promueve el bienestar integral, la inclusión digital y el envejecimiento activo y productivo de los adultos mayores en Bolivia y Latinoamérica.</p>
+        <div class="lpf-compat">
+          <svg viewBox="0 0 28 22" fill="none" style="width:18px"><rect x="1" y="1" width="26" height="17" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M9 21h10M14 18v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>+</span>
+          <svg viewBox="0 0 16 26" fill="none" style="width:12px"><rect x="1" y="1" width="14" height="24" rx="3" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="21" r="1" fill="currentColor"/></svg>
+          <span style="margin-left:4px">Navegación 100% móvil y escritorio</span>
+        </div>
+      </div>
+      <div class="lpf-col">
+        <h5>Misión y Visión</h5>
+        <div class="lpf-mv-box"><div class="lpf-mv-lbl">🎯 Misión</div><p class="lpf-mv-box">Brindar un entorno digital inclusivo que optimice la calidad de vida de los adultos mayores.</p></div>
+        <div class="lpf-mv-box" style="margin-top:10px"><div class="lpf-mv-lbl">🌎 Visión</div><p class="lpf-mv-box">Ser la app líder en Latinoamérica en bienestar integral e inclusión digital de adultos mayores.</p></div>
+      </div>
+      <div class="lpf-col">
+        <h5>Plataforma</h5>
+        <ul>
+          <li><button onclick="showScreen('screen-register')">Crear cuenta</button></li>
+          <li><button onclick="showScreen('screen-login')">Iniciar sesión</button></li>
+          <li><button onclick="document.getElementById('sec-about').scrollIntoView({behavior:'smooth'})">Misión y Visión</button></li>
+          <li><button onclick="document.getElementById('sec-feat').scrollIntoView({behavior:'smooth'})">Funciones</button></li>
+        </ul>
+      </div>
+      <div class="lpf-col">
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="#">Términos y condiciones</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Centro de ayuda</a></li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+        <div style="margin-top:18px">
+          <div style="font-size:.7rem;color:rgba(255,255,255,.35);margin-bottom:7px;font-weight:700;text-transform:uppercase;letter-spacing:.06em">Compatible con</div>
+          <div class="lpf-browsers"><span class="lpf-br">Chrome</span><span class="lpf-br">Firefox</span><span class="lpf-br">Brave</span><span class="lpf-br">Edge</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="lpf-bottom">
+      <span class="lpf-copy">© 2025 Compañía Activa — Bolivia. Todos los derechos reservados.</span>
+      <div class="lpf-links"><a href="#">Privacidad</a><a href="#">Términos</a><a href="#">Contacto</a></div>
+    </div>
+  </footer>
+</div>
+
+<!-- ╔══════════════════════════════════╗
+     ║  PANTALLA 2 — REGISTRO          ║
+     ╚══════════════════════════════════╝ -->
+<div id="screen-register" class="screen">
+  <div class="reg-topbar">
+    <div class="reg-brand">
+      <div class="reg-brand-logo"><svg viewBox="0 0 48 48" fill="none"><path d="M14 18h20M14 24h14M14 30h17" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="34" cy="14" r="6" fill="#4ADE80"/><path d="M31.5 14l2 2 3.5-3.5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <span class="reg-brand-name">COMPAÑÍA ACTIVA</span>
+    </div>
+    <button class="reg-back" onclick="showScreen('screen-welcome')">
+      <svg viewBox="0 0 20 20" fill="none"><path d="M12 15l-5-5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      Volver al inicio
+    </button>
+  </div>
+  <div class="reg-body">
+    <!-- Panel lateral con pasos -->
+    <div class="reg-sidebar">
+      <div class="rcs-list">
+        <div class="rcs-item active" id="rcs-1"><div class="rcs-num">1</div><div class="rcs-info"><div class="rcs-title">Datos personales</div><div class="rcs-desc">Nombre, CI, género, nacimiento, ubicación</div></div></div>
+        <div class="rcs-item" id="rcs-2"><div class="rcs-num">2</div><div class="rcs-info"><div class="rcs-title">Información de contacto</div><div class="rcs-desc">Correo, celular, ocupación</div></div></div>
+        <div class="rcs-item" id="rcs-3"><div class="rcs-num">3</div><div class="rcs-info"><div class="rcs-title">Credenciales de acceso</div><div class="rcs-desc">Usuario, contraseña, términos</div></div></div>
+      </div>
+      <div class="reg-note">
+        <div class="reg-note-lbl">🏢 Compañía Activa</div>
+        <p class="reg-note">Plataforma para personas mayores de 50 años que quieren mantenerse activas, conectadas y productivas.</p>
+      </div>
+    </div>
+    <!-- Card del formulario -->
+    <div class="reg-card">
+      <div class="reg-card-head">
+        <div class="rch-tag" id="rch-tag">Paso 1 de 3</div>
+        <h2 id="rch-title">Datos personales</h2>
+        <p id="rch-desc">Completa tu información básica para crear tu perfil</p>
+      </div>
+      <div class="reg-card-body">
+        <!-- PASO 1 -->
+        <div class="reg-form-step active" id="step-1">
+          <div class="field"><label>Nombre completo <sup>*</sup></label><div class="input-box"><svg class="fi" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="7" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M4 17c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input type="text" id="reg-nombre" placeholder="Ej: María López Fernández" autocomplete="name"/></div></div>
+          <div class="field-row">
+            <div class="field"><label>Carnet de identidad <sup>*</sup></label><div class="input-box"><svg class="fi" viewBox="0 0 20 20" fill="none"><rect x="3" y="5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 9h6M7 12h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input type="text" id="reg-ci" placeholder="Ej: 1234567" maxlength="15" inputmode="numeric"/></div></div>
+            <div class="field"><label>Género <sup>*</sup></label><div class="input-box sel"><svg class="fi" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M10 11v6M7 14h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><select id="reg-genero"><option value="">Seleccionar</option><option>Masculino</option><option>Femenino</option><option>Prefiero no decir</option></select></div></div>
+          </div>
+          <div class="field"><label>Fecha de nacimiento <sup>*</sup></label><div class="input-box"><svg class="fi" viewBox="0 0 20 20" fill="none"><rect x="3" y="4" width="14" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3 8h14M7 3v2M13 3v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input type="date" id="reg-nacimiento"/></div><span class="fhint" id="age-hint">Debes tener 50 años o más para registrarte</span></div>
+          <div class="field-row">
+            <div class="field"><label>Departamento <sup>*</sup></label><div class="input-box sel"><svg class="fi" viewBox="0 0 20 20" fill="none"><path d="M10 2C7.2 2 5 4.2 5 7c0 4.2 5 11 5 11s5-6.8 5-11c0-2.8-2.2-5-5-5z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="7" r="1.5" stroke="currentColor" stroke-width="1.5"/></svg><select id="reg-departamento"><option value="">Seleccionar</option><option>Santa Cruz</option><option>La Paz</option><option>Cochabamba</option><option>Oruro</option><option>Potosí</option><option>Sucre (Chuquisaca)</option><option>Tarija</option><option>Beni</option><option>Pando</option></select></div></div>
+            <div class="field"><label>Ciudad <sup>*</sup></label><div class="input-box"><svg class="fi" viewBox="0 0 20 20" fill="none"><path d="M3 17V8l7-5 7 5v9" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><rect x="7.5" y="12" width="5" height="5" rx=".5" stroke="currentColor" stroke-width="1.5"/></svg><input type="text" id="reg-ciudad" placeholder="Ej: Santa Cruz"/></div></div>
+          </div>
+          <button class="btn-primary full" onclick="validateStep1()">Continuar →</button>
+          <p class="switch-link">¿Ya tienes cuenta? <a href="#" onclick="showScreen('screen-login')">Inicia sesión</a></p>
+        </div>
+        <!-- PASO 2 -->
+        <div class="reg-form-step" id="step-2">
+          <div class="field"><label>Correo electrónico <sup>*</sup></label><div class="input-box"><svg class="fi" viewBox="0 0 20 20" fill="none"><rect x="3" y="5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3 8l7 4.5L17 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input type="email" id="reg-email" placeholder="tucorreo@ejemplo.com" autocomplete="email" inputmode="email"/></div><span class="fhint">Se usará para ingresar a tu cuenta</span></div>
+          <div class="field"><label>Número de celular <sup>*</sup></label><div class="input-box"><svg class="fi" viewBox="0 0 20 20" fill="none"><rect x="6" y="2" width="8" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="15" r=".5" fill="currentColor"/></svg><input type="tel" id="reg-telefono" placeholder="Ej: 70123456" maxlength="10" inputmode="tel"/></div><span class="fhint">Número boliviano (8 dígitos)</span></div>
+          <div class="field"><label>Ocupación actual</label><div class="input-box sel"><svg class="fi" viewBox="0 0 20 20" fill="none"><rect x="3" y="6" width="14" height="10" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M7 6V5a3 3 0 016 0v1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><select id="reg-ocupacion"><option value="">Seleccionar (opcional)</option><option>Jubilado / Pensionado</option><option>Trabajador independiente</option><option>Empleado</option><option>Ama / Amo de casa</option><option>Buscando trabajo</option><option>Otro</option></select></div></div>
+          <div class="field"><label>Contacto de emergencia</label><div class="input-box"><svg class="fi" viewBox="0 0 20 20" fill="none"><path d="M16.8 13.5l-2.7-.4a1 1 0 00-.8.3l-1.3 1.3a13 13 0 01-6.7-6.7l1.3-1.3a1 1 0 00.3-.8l-.4-2.7A1 1 0 005.5 3h-1.8C2.8 3 2 3.8 2 4.7c0 8.4 6.9 15.3 15.3 15.3.9 0 1.7-.8 1.7-1.7v-1.8a1 1 0 00-.9-1z" stroke="currentColor" stroke-width="1.5"/></svg><input type="tel" id="reg-emergencia" placeholder="Número de un familiar" maxlength="10" inputmode="tel"/></div></div>
+          <div class="btn-pair"><button class="btn-ghost" onclick="goToStep(1)">← Atrás</button><button class="btn-primary" onclick="validateStep2()">Continuar →</button></div>
+        </div>
+        <!-- PASO 3 -->
+        <div class="reg-form-step" id="step-3">
+          <div class="field"><label>Nombre de usuario <sup>*</sup></label><div class="input-box"><svg class="fi" viewBox="0 0 20 20" fill="none"><path d="M10 2a8 8 0 100 16A8 8 0 0010 2z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="8" r="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M4.5 16.5c.5-2.5 3-4 5.5-4s5 1.5 5.5 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input type="text" id="reg-username" placeholder="Ej: maria_activa" maxlength="30" oninput="checkUsername(this.value)" autocomplete="username"/></div><span class="fhint" id="username-status">Solo letras, números y _ (mínimo 3 caracteres)</span></div>
+          <div class="field"><label>Contraseña <sup>*</sup></label><div class="input-box"><svg class="fi" viewBox="0 0 20 20" fill="none"><rect x="5" y="9" width="10" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M7 9V7a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input type="password" id="reg-password" placeholder="Mínimo 8 caracteres" oninput="checkPasswordStrength(this.value)" autocomplete="new-password"/><button type="button" class="eye-btn" onclick="togglePassword('reg-password',this)"><svg viewBox="0 0 20 20" fill="none"><path d="M2 10s3-6 8-6 8 6 8 6-3 6-8 6-8-6-8-6z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg></button></div><div class="pw-bar"><div class="pw-fill" id="pw-fill"></div></div><span class="fhint" id="pw-label">Ingresa una contraseña segura</span></div>
+          <div class="field"><label>Confirmar contraseña <sup>*</sup></label><div class="input-box"><svg class="fi" viewBox="0 0 20 20" fill="none"><rect x="5" y="9" width="10" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M7 9V7a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input type="password" id="reg-password2" placeholder="Repite tu contraseña" autocomplete="new-password"/><button type="button" class="eye-btn" onclick="togglePassword('reg-password2',this)"><svg viewBox="0 0 20 20" fill="none"><path d="M2 10s3-6 8-6 8 6 8 6-3 6-8 6-8-6-8-6z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg></button></div></div>
+          <div class="chk-group">
+            <label class="chk-label"><input type="checkbox" id="reg-terms"/> <span>Acepto los <a href="#" class="tlink">términos y condiciones</a> y la <a href="#" class="tlink">política de privacidad</a></span></label>
+            <label class="chk-label"><input type="checkbox" id="reg-news" checked/> <span>Quiero recibir novedades y ofertas por correo</span></label>
+          </div>
+          <div class="btn-pair"><button class="btn-ghost" onclick="goToStep(2)">← Atrás</button><button class="btn-primary" onclick="registerUser()">Crear cuenta ✓</button></div>
+          <p class="switch-link">¿Ya tienes cuenta? <a href="#" onclick="showScreen('screen-login')">Inicia sesión aquí</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ╔══════════════════════════════════╗
+     ║  PANTALLA 3 — LOGIN             ║
+     ╚══════════════════════════════════╝ -->
+<div id="screen-login" class="screen">
+  <div class="login-wrap">
+    <div class="login-logo-area">
+      <div class="lla-ico"><svg viewBox="0 0 48 48" fill="none"><path d="M14 18h20M14 24h14M14 30h17" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="34" cy="14" r="6" fill="#4ADE80"/><path d="M31.5 14l2 2 3.5-3.5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="lla-name">COMPAÑÍA ACTIVA</div>
+      <div class="lla-sub">Envejecimiento activo y productivo</div>
+    </div>
+    <div class="login-card">
+      <h2>Iniciar sesión</h2>
+      <div class="login-sub">Bienvenido de vuelta a tu comunidad</div>
+      <div class="field"><label>Correo o nombre de usuario <sup>*</sup></label><div class="input-box"><svg class="fi" viewBox="0 0 20 20" fill="none"><rect x="3" y="5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3 8l7 4.5L17 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input type="text" id="login-id" placeholder="tucorreo@ejemplo.com" autocomplete="username" inputmode="email"/></div></div>
+      <div class="field" style="margin-top:14px"><label>Contraseña <sup>*</sup></label><div class="input-box"><svg class="fi" viewBox="0 0 20 20" fill="none"><rect x="5" y="9" width="10" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M7 9V7a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input type="password" id="login-pw" placeholder="Tu contraseña" onkeydown="if(event.key==='Enter')loginUser()" autocomplete="current-password"/><button type="button" class="eye-btn" onclick="togglePassword('login-pw',this)"><svg viewBox="0 0 20 20" fill="none"><path d="M2 10s3-6 8-6 8 6 8 6-3 6-8 6-8-6-8-6z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg></button></div></div>
+      <div class="login-meta"><label class="chk-label"><input type="checkbox" id="remember"/><span>Recordarme</span></label><a href="#" class="tlink" style="font-size:.83rem">¿Olvidaste tu contraseña?</a></div>
+      <button class="btn-primary full" onclick="loginUser()">Ingresar a mi cuenta</button>
+      <div class="divider-line"><span>o</span></div>
+      <button class="btn-outline full" onclick="showScreen('screen-register')">Crear una cuenta nueva</button>
+      <div id="login-err" class="err-box hidden"></div>
+    </div>
+    <div class="login-links">
+      <button onclick="showScreen('screen-welcome')">← Volver al inicio</button>
+      <a href="#">Términos de uso</a>
+      <a href="#">Privacidad</a>
+    </div>
+  </div>
+</div>
+
+<!-- ╔══════════════════════════════════╗
+     ║  PANTALLA 4 — APP / DASHBOARD   ║
+     ╚══════════════════════════════════╝ -->
+<div id="screen-app" class="screen">
+  <div class="sidebar-overlay" id="sidebar-overlay" onclick="closeSidebarMobile()"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sb-brand"><div class="sb-brand-icon"><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14" fill="#7C3AED" fill-opacity=".12"/><path d="M9 12h14M9 16h10M9 20h12" stroke="#7C3AED" stroke-width="2" stroke-linecap="round"/><circle cx="25" cy="9" r="5" fill="#4ADE80"/><path d="M23 9l1.5 1.5 3-3" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="sb-brand-text"><span class="sb-name">Compañía Activa</span><span class="sb-tag">Activos hoy</span></div></div>
+      <div class="sb-user"><div class="sb-avatar" id="sb-avatar">CA</div><div class="sb-user-info"><span class="sb-user-name" id="sb-user-name">Cargando...</span><span class="sb-user-plan" id="sb-user-plan">Plan Gratuito</span></div></div>
+      <nav class="sb-nav">
+        <a class="sbn-item active" data-mod="inicio"   onclick="navigateTo('inicio',this)"><svg viewBox="0 0 20 20" fill="none"><path d="M3 10.5L10 4l7 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 9v7a1 1 0 001 1h3v-4h2v4h3a1 1 0 001-1V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Inicio</span></a>
+        <a class="sbn-item" data-mod="trabajo"  onclick="navigateTo('trabajo',this)"><svg viewBox="0 0 20 20" fill="none"><rect x="3" y="6" width="14" height="10" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M7 6V5a3 3 0 016 0v1M10 11v2M9 12h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Oportunidades</span><span class="sbn-badge">12</span></a>
+        <a class="sbn-item" data-mod="juegos"   onclick="navigateTo('juegos',this)"><svg viewBox="0 0 20 20" fill="none"><rect x="2" y="6" width="16" height="10" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M6 10v2M5 11h2M12 11h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="14" cy="9.5" r=".8" fill="currentColor"/></svg><span>Juegos Mentales</span><span class="sbn-badge games" id="sb-game-badge">0/3</span></a>
+        <a class="sbn-item" data-mod="entrete"  onclick="navigateTo('entrete',this)"><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.5l5 2.5-5 2.5V7.5z" fill="currentColor"/></svg><span>Entretenimiento</span></a>
+        <a class="sbn-item" data-mod="amigos"   onclick="navigateTo('amigos',this)"><svg viewBox="0 0 20 20" fill="none"><circle cx="8" cy="7" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M2 17c0-3.3 2.7-6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="14" cy="8" r="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M10.5 17c0-2.5 1.6-4.5 3.5-4.5S18 14.5 18 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Amistades</span><span class="sbn-badge online" id="sb-online-badge">3</span></a>
+        <div class="sbn-divider"></div>
+        <a class="sbn-item sbn-premium" data-mod="planes" onclick="navigateTo('planes',this)"><svg viewBox="0 0 20 20" fill="none"><path d="M2 2h2l.4 2M7 13h10l2-7H5.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="16" r="1.5" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="16" r="1.5" stroke="currentColor" stroke-width="1.5"/></svg><span>Planes y Precios</span><span class="sbn-badge" style="background:#FEF3C7;color:#92400E">PRO</span></a>
+      </nav>
+      <div class="sb-footer">
+        <div class="streak-widget"><div class="sw-fire">🔥</div><div class="sw-info"><span class="sw-num" id="sb-streak-num">0</span><span class="sw-lbl">días de racha</span></div><div class="sw-xp"><span class="sw-xp-num" id="sb-xp-num">0</span><span class="sw-xp-lbl">XP</span></div></div>
+        <button class="logout-btn" onclick="logout()"><svg viewBox="0 0 20 20" fill="none"><path d="M13 7l4 3-4 3M17 10H8M10 4H5a1 1 0 00-1 1v10a1 1 0 001 1h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cerrar sesión</span></button>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <button class="sidebar-toggle" onclick="toggleSidebar()"><svg viewBox="0 0 20 20" fill="none"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+        <div class="topbar-brand"><span class="topbar-logo">💜</span><h1 class="topbar-title" id="topbar-title">Inicio</h1></div>
+        <div class="topbar-right">
+          <div class="tb-pill streak">🔥 <span id="tb-streak">0</span></div>
+          <div class="tb-pill xp">⭐ <span id="tb-xp">0</span></div>
+          <button class="tb-icon-btn" onclick="navigateTo('planes',document.querySelector('[data-mod=planes]'))" title="Planes"><svg viewBox="0 0 20 20" fill="none"><path d="M2 2h2l.4 2M7 13h10l2-7H5.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="16" r="1.5" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="16" r="1.5" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        </div>
+      </header>
+      <main class="content-area" id="content-area">
+        <!-- INICIO -->
+        <div class="mod-panel active" id="mod-inicio">
+          <div class="hero-banner"><div class="hb-text"><p class="hb-greeting" id="hb-greeting">¡Buenos días!</p><h2 class="hb-name" id="hb-name">Bienvenido</h2><p class="hb-sub">¿Listo para mantenerte activo hoy?</p></div><div class="hb-avatar">🌟</div></div>
+          <div class="stats-row">
+            <div class="stat-card sc-purple"><div class="sc-icon">🔥</div><div class="sc-data"><span class="sc-num" id="s-streak">0</span><span class="sc-lbl">Racha</span></div></div>
+            <div class="stat-card sc-green"><div class="sc-icon">⭐</div><div class="sc-data"><span class="sc-num" id="s-xp">0</span><span class="sc-lbl">XP</span></div></div>
+            <div class="stat-card sc-orange"><div class="sc-icon">🏆</div><div class="sc-data"><span class="sc-num" id="s-logros">0</span><span class="sc-lbl">Logros</span></div></div>
+            <div class="stat-card sc-blue"><div class="sc-icon">🧩</div><div class="sc-data"><span class="sc-num"><span id="g-count">0</span>/3</span><span class="sc-lbl">Juegos</span></div></div>
+          </div>
+          <div class="streak-progress-card">
+            <div class="spc-header"><div><h4>Progreso para activar tu racha</h4><p>Juega 3 juegos <strong>o</strong> envía un mensaje hoy</p></div><span class="spc-pill" id="spc-pill">0 / 3</span></div>
+            <div class="spc-bar"><div class="spc-fill" id="spc-fill" style="width:0%"></div></div>
+            <div class="spc-opts"><div class="spc-opt" id="spc-opt-games"><span>🧩</span><span>Completar 3 juegos</span></div><div class="spc-sep">o</div><div class="spc-opt" id="spc-opt-chat"><span>💬</span><span>Enviar un mensaje</span></div></div>
+          </div>
+          <h3 class="section-title">Nuestra misión y visión</h3>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:4px">
+            <div style="background:linear-gradient(135deg,#F5F3FF,#EDE9FE);border:1px solid #DDD6FE;border-radius:16px;padding:20px;position:relative;overflow:hidden"><div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#7C3AED,#A78BFA)"></div><div style="font-size:1.4rem;margin-bottom:8px">🎯</div><div style="font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#6D28D9;margin-bottom:6px">Misión</div><p style="font-size:.82rem;color:var(--text-secondary);line-height:1.7">Brindar a los adultos mayores un entorno digital inclusivo, seguro y accesible que optimice su calidad de vida mediante la vinculación laboral, estimulación cognitiva y socialización activa.</p></div>
+            <div style="background:linear-gradient(135deg,#ECFDF5,#D1FAE5);border:1px solid #6EE7B7;border-radius:16px;padding:20px;position:relative;overflow:hidden"><div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#059669,#34D399)"></div><div style="font-size:1.4rem;margin-bottom:8px">🌎</div><div style="font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#065F46;margin-bottom:6px">Visión</div><p style="font-size:.82rem;color:var(--text-secondary);line-height:1.7">Ser la aplicación líder en Latinoamérica en bienestar integral, inclusión digital y fomento del envejecimiento activo y productivo de los adultos mayores.</p></div>
+          </div>
+          <h3 class="section-title">¿Qué quieres hacer hoy?</h3>
+          <div class="quick-grid">
+            <div class="quick-card qc-purple" onclick="navigateTo('trabajo',document.querySelector('[data-mod=trabajo]'))"><div class="qc-top"><div class="qc-ico">💼</div><span class="qc-tag">12 nuevos</span></div><h4>Oportunidades Laborales</h4><p>Empleos flexibles</p></div>
+            <div class="quick-card qc-indigo" onclick="navigateTo('juegos',document.querySelector('[data-mod=juegos]'))"><div class="qc-top"><div class="qc-ico">🧩</div><span class="qc-tag">+50 XP</span></div><h4>Juegos Mentales</h4><p>Ejercita tu mente</p></div>
+            <div class="quick-card qc-rose"   onclick="navigateTo('entrete',document.querySelector('[data-mod=entrete]'))"><div class="qc-top"><div class="qc-ico">🎬</div><span class="qc-tag">4 nuevos</span></div><h4>Entretenimiento</h4><p>Talleres y videos</p></div>
+            <div class="quick-card qc-teal"   onclick="navigateTo('amigos',document.querySelector('[data-mod=amigos]'))"><div class="qc-top"><div class="qc-ico">👥</div><span class="qc-tag online-tag">3 en línea</span></div><h4>Amistades y Chat</h4><p>Conecta con otros</p></div>
+          </div>
+        </div>
+        <!-- TRABAJO -->
+        <div class="mod-panel" id="mod-trabajo"><div class="mod-header"><div><h2>Oportunidades Laborales</h2><p>Trabajos adaptados a tu experiencia y disponibilidad</p></div></div><div class="filter-bar" id="job-filters"><button class="filter-btn active" onclick="filterJobs('todos',this)">Todos</button><button class="filter-btn" onclick="filterJobs('educacion',this)">Educación</button><button class="filter-btn" onclick="filterJobs('servicio',this)">Servicios</button><button class="filter-btn" onclick="filterJobs('artesanal',this)">Artesanal</button><button class="filter-btn" onclick="filterJobs('cuidado',this)">Cuidado</button></div><div class="job-grid" id="job-grid"></div></div>
+        <!-- JUEGOS -->
+        <div class="mod-panel" id="mod-juegos"><div class="mod-header"><div><h2>Juegos Mentales</h2><p>Cada partida suma a tu racha diaria</p></div><div class="games-pill" id="gpp"><span>🧩</span><span id="gpp-text">0 de 3 hoy</span><div class="gpp-bar"><div class="gpp-fill" id="gpp-fill" style="width:0%"></div></div></div></div><div class="game-selector" id="game-selector"><div class="gs-card" onclick="launchGame('memoria')"><div class="gs-preview gs-memo"><span>🃏</span><span>🎴</span><span>🃏</span><span>🎴</span></div><div class="gs-info"><h4>Juego de Memoria</h4><p>Encuentra todos los pares</p><div class="gs-meta"><span>⏱ ~5 min</span><span class="gs-xp">+20 XP</span></div></div></div><div class="gs-card" onclick="launchGame('sopa')"><div class="gs-preview gs-sopa"><span>A</span><span>M</span><span>O</span><span>R</span><span>S</span><span>O</span><span>L</span><span>P</span></div><div class="gs-info"><h4>Sopa de Letras</h4><p>Encuentra las 5 palabras</p><div class="gs-meta"><span>⏱ ~8 min</span><span class="gs-xp">+25 XP</span></div></div></div><div class="gs-card" onclick="launchGame('puzzle')"><div class="gs-preview gs-puzzle"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span class="empty"></span></div><div class="gs-info"><h4>Rompecabezas</h4><p>Ordena los números 1 al 8</p><div class="gs-meta"><span>⏱ ~10 min</span><span class="gs-xp">+30 XP</span></div></div></div><div class="gs-card" onclick="launchGame('sudoku')"><div class="gs-preview gs-sudoku"><span>·</span><span>3</span><span>·</span><span>1</span><span>·</span><span>4</span><span>·</span><span>2</span><span>·</span></div><div class="gs-info"><h4>Sudoku</h4><p>Completa el tablero 9×9</p><div class="gs-meta"><span>⏱ ~15 min</span><span class="gs-xp">+40 XP</span></div></div></div></div><div class="game-area hidden" id="game-area"><div class="ga-bar"><button class="ga-back-btn" onclick="exitGame()"><svg viewBox="0 0 20 20" fill="none"><path d="M12 15l-5-5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Salir</button><span class="ga-title" id="ga-title">Juego</span><div class="ga-stats"><span id="ga-moves">0 movs</span><span class="ga-timer" id="ga-timer">00:00</span></div></div><div class="ga-board" id="ga-board"></div></div></div>
+        <!-- ENTRETENIMIENTO -->
+        <div class="mod-panel" id="mod-entrete"><div class="mod-header"><div><h2>Entretenimiento</h2><p>Aprende, disfruta y descubre cosas nuevas cada día</p></div></div><div class="filter-bar"><button class="filter-btn active" onclick="filterContent('todos',this)">Todos</button><button class="filter-btn" onclick="filterContent('cocina',this)">🍲 Cocina</button><button class="filter-btn" onclick="filterContent('salud',this)">💪 Salud</button><button class="filter-btn" onclick="filterContent('cultura',this)">🎭 Cultura</button><button class="filter-btn" onclick="filterContent('tecnologia',this)">📱 Tecnología</button></div><div class="content-grid" id="content-grid"></div></div>
+        <!-- AMISTADES -->
+        <div class="mod-panel" id="mod-amigos">
+          <div class="amigos-tabs">
+            <button class="at-tab active" data-atab="chat"        onclick="switchATab('chat',this)"><svg style="width:15px;height:15px" viewBox="0 0 20 20" fill="none"><path d="M2 5a2 2 0 012-2h12a2 2 0 012 2v7a2 2 0 01-2 2H7l-4 3V5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Mis chats</button>
+            <button class="at-tab" data-atab="buscar"     onclick="switchATab('buscar',this)"><svg style="width:15px;height:15px" viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M14 14l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Buscar personas</button>
+            <button class="at-tab" data-atab="solicitudes" onclick="switchATab('solicitudes',this)"><svg style="width:15px;height:15px" viewBox="0 0 20 20" fill="none"><circle cx="8" cy="7" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M2 17c0-3.3 2.7-6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M14 10v6M11 13h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Solicitudes<span class="at-badge" id="at-badge" style="display:none">2</span></button>
+          </div>
+          <div class="at-panel active" id="at-chat">
+            <div class="chat-layout">
+              <div class="chat-sidebar" id="chat-sidebar-panel"><div class="chat-sb-header"><h3>Amigos</h3><div class="online-pill"><span class="dot-green"></span><span id="online-count">3</span> en línea</div></div><div class="chat-search"><svg viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M14 14l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input type="text" placeholder="Buscar amigo..."/></div><div class="contact-list" id="contact-list"></div></div>
+              <div class="chat-main" id="chat-main-panel">
+                <div class="chat-empty" id="chat-empty"><div class="ce-icon">💬</div><h3>Selecciona una conversación</h3><p>Tu primer mensaje del día activa tu racha.</p></div>
+                <div class="chat-window hidden" id="chat-window"><div class="chat-wh"><button class="chat-back-btn" onclick="backToContacts()"><svg viewBox="0 0 20 20" fill="none"><path d="M12 15l-5-5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="cwh-av" id="cwh-av">??</div><div><span class="cwh-name" id="cwh-name">Usuario</span><span class="cwh-status" id="cwh-status">en línea</span></div></div><div class="chat-messages" id="chat-messages"></div><div class="chat-input-bar"><input type="text" id="chat-input" class="chat-input" placeholder="Escribe un mensaje..." onkeydown="if(event.key==='Enter')sendMessage()" autocomplete="off"/><button class="send-btn" onclick="sendMessage()"><svg viewBox="0 0 20 20" fill="none"><path d="M17 10L3 3l3 7-3 7 14-7z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></button></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="at-panel" id="at-buscar"><div class="dir-search-bar"><svg viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M14 14l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><input type="text" id="dir-search" placeholder="Busca por nombre o ciudad..." oninput="Amistades.renderDirectory(this.value)"/></div><div class="users-grid" id="users-grid"></div></div>
+          <div class="at-panel" id="at-solicitudes"><div id="solicitudes-list"></div></div>
+        </div>
+        <!-- PLANES -->
+        <div class="mod-panel" id="mod-planes"><div class="planes-hero"><div class="ph-tag">🛒 PLANES Y PRECIOS</div><h2>Elige el plan que mejor se adapte a ti</h2><p>Desde gratuito hasta empresarial. Todos incluyen acceso a la comunidad.</p><div class="billing-toggle"><button class="bt-btn active" onclick="setBilling('mensual',this)">Mensual</button><button class="bt-btn" onclick="setBilling('anual',this)">Anual <span style="font-size:.72rem;background:#4ADE80;color:#052e16;padding:2px 7px;border-radius:100px;margin-left:4px">-15%</span></button></div></div><div class="planes-grid" id="planes-grid"></div><div class="pago-empresa-section"><div class="pes-header"><div class="pes-icon">💼</div><div><h3>Publicar ofertas de empleo</h3><p>¿Buscas trabajadores mayores de 50 años? Publica tus ofertas aquí.</p></div></div><div class="empleo-prices" id="empleo-prices-grid"></div></div><div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-xl);padding:22px;text-align:center;margin-top:8px"><p style="font-size:.88rem;color:var(--text-muted)">🔒 Pagos seguros · Cancela cuando quieras · Soporte en español · Precios en bolivianos</p></div></div>
+      </main>
+      <nav class="bottom-nav" id="bottom-nav">
+        <button class="bn-item active" data-mod="inicio"   onclick="navigateTo('inicio',this)"><svg viewBox="0 0 20 20" fill="none"><path d="M3 10.5L10 4l7 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 9v7a1 1 0 001 1h3v-4h2v4h3a1 1 0 001-1V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Inicio</span></button>
+        <button class="bn-item" data-mod="trabajo"  onclick="navigateTo('trabajo',this)"><svg viewBox="0 0 20 20" fill="none"><rect x="3" y="6" width="14" height="10" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M7 6V5a3 3 0 016 0v1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Trabajo</span><span class="bn-badge">12</span></button>
+        <button class="bn-item" data-mod="juegos"   onclick="navigateTo('juegos',this)"><svg viewBox="0 0 20 20" fill="none"><rect x="2" y="6" width="16" height="10" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M6 10v2M5 11h2M12 11h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Juegos</span><span class="bn-badge games" id="bn-game-badge">0/3</span></button>
+        <button class="bn-item" data-mod="amigos"   onclick="navigateTo('amigos',this)"><svg viewBox="0 0 20 20" fill="none"><circle cx="8" cy="7" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M2 17c0-3.3 2.7-6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="14" cy="8" r="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M10.5 17c0-2.5 1.6-4.5 3.5-4.5S18 14.5 18 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Amigos</span><span class="bn-badge online">3</span></button>
+        <button class="bn-item" data-mod="planes"   onclick="navigateTo('planes',this)"><svg viewBox="0 0 20 20" fill="none"><path d="M2 2h2l.4 2M7 13h10l2-7H5.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="16" r="1.5" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="16" r="1.5" stroke="currentColor" stroke-width="1.5"/></svg><span>Planes</span></button>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<!-- TOASTS -->
+<div id="toast-container" role="status" aria-live="polite"></div>
+
+<!-- MODALES -->
+<div id="modal-upsell" class="modal-bg hidden"><div class="modal-card upsell-card"><div class="upsell-head"><div class="uh-emoji">🎉</div><h2>¡Hola, <span id="upsell-first-name">amigo</span>!</h2><p>Tu cuenta está lista. ¿Con qué plan quieres comenzar?</p></div><div class="upsell-body"><div class="upsell-plans"><div class="up-card"><div class="up-icon">🌱</div><div class="up-name">Gratuito</div><div class="up-price-free">Bs 0</div><div class="up-period">Para siempre</div><ul class="up-features" style="list-style:none;padding:0"><li>3 juegos por día</li><li>Ver 5 empleos/mes</li><li>Chat con amigos</li></ul><button class="up-cta" onclick="startFree()">Empezar gratis</button></div><div class="up-card featured"><div class="up-popular">⭐ MÁS POPULAR</div><div class="up-icon">⭐</div><div class="up-name">Premium</div><div class="up-price">Bs 25</div><div class="up-period">/ mes · ≈ $3.5 USD</div><ul class="up-features" style="list-style:none;padding:0"><li>Juegos ilimitados</li><li>Todos los empleos</li><li>Talleres exclusivos</li><li>Sin publicidad</li></ul><button class="up-cta" onclick="startPlan('premium')">Comenzar Premium →</button></div><div class="up-card"><div class="up-icon">🏢</div><div class="up-name">Empresarial</div><div class="up-price" style="font-size:1.1rem">Bs 70</div><div class="up-period">/ mes · ≈ $10 USD</div><ul class="up-features" style="list-style:none;padding:0"><li>Todo de Premium</li><li>Publicar 5 empleos</li><li>Panel de empresa</li></ul><button class="up-cta" onclick="startPlan('empresarial')">Plan Empresarial →</button></div></div><button class="upsell-skip" onclick="startFree()">Continuar con el plan gratuito →</button></div></div></div>
+<div id="modal-edad"    class="modal-bg hidden"><div class="modal-card error-card"><div class="mc-icon">🚫</div><h3>No puedes registrarte</h3><p id="modal-edad-msg"></p><div class="mc-detail" id="modal-edad-detail"></div><button class="btn-primary" onclick="closeModal('modal-edad')">Entendido</button></div></div>
+<div id="modal-error"   class="modal-bg hidden"><div class="modal-card warn-card"><div class="mc-icon">⚠️</div><h3 id="modal-err-title">Atención</h3><p id="modal-err-msg"></p><button class="btn-primary" onclick="closeModal('modal-error')">Entendido</button></div></div>
+<div id="modal-job"     class="modal-bg hidden"><div class="modal-card"><button class="mc-close" onclick="closeModal('modal-job')">✕</button><div class="mc-icon" id="job-modal-icon">💼</div><h3 id="job-modal-title">Postularme</h3><p id="job-modal-desc"></p><div class="field" style="margin-top:16px"><label>Mensaje para el empleador</label><textarea id="job-msg" rows="4" placeholder="Cuéntale sobre ti..." style="width:100%;padding:12px 14px;border:2px solid var(--border);border-radius:10px;font-family:inherit;font-size:.95rem;resize:vertical;margin-top:6px;color:var(--text-primary);background:var(--surface);outline:none" onfocus="this.style.borderColor='var(--border-focus)'" onblur="this.style.borderColor='var(--border)'"></textarea></div><button class="btn-primary full" style="margin-top:14px" onclick="submitJob()">Enviar postulación ✓</button></div></div>
+<div id="modal-content" class="modal-bg hidden"><div class="modal-card"><button class="mc-close" onclick="closeModal('modal-content')">✕</button><div class="cm-thumb" id="cm-thumb"></div><h3 id="cm-title" style="margin-top:16px"></h3><p id="cm-desc" style="color:var(--text-secondary);margin-top:8px;line-height:1.6"></p><div id="cm-meta" style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap"></div><button class="btn-primary full" style="margin-top:16px" onclick="closeModal('modal-content');showToast('success','¡Inscrito!','El taller comenzará pronto 🎉')">Inscribirme gratis</button></div></div>
+<div id="modal-payment" class="modal-bg hidden"><div class="modal-card payment-modal-card" style="text-align:left;padding:0"><div class="pm-header"><button class="mc-close" style="position:absolute;top:12px;right:12px;background:rgba(255,255,255,.2);color:#fff" onclick="closeModal('modal-payment')">✕</button><h3>Plan Premium</h3><p>Suscripción mensual · Bs 25</p></div><div class="pm-body"><div class="pm-plan-summary"><span class="pm-plan-name">Plan</span><span class="pm-plan-price">Bs 0</span></div><div class="pm-methods-label">Elige cómo pagar</div><div class="pm-methods"><div class="pm-method" data-mid="qr" onclick="selectMetodo('qr')"><div class="pm-method-icon">📱</div><div class="pm-method-info"><div class="pm-method-name">Pago QR</div><div class="pm-method-sub">Escanea con tu banco</div></div><div class="pm-radio"></div></div><div class="pm-method" data-mid="tigo" onclick="selectMetodo('tigo')"><div class="pm-method-icon">💚</div><div class="pm-method-info"><div class="pm-method-name">Tigo Money</div><div class="pm-method-sub">Envío al número</div></div><div class="pm-radio"></div></div><div class="pm-method" data-mid="banco" onclick="selectMetodo('banco')"><div class="pm-method-icon">🏦</div><div class="pm-method-info"><div class="pm-method-name">Transferencia</div><div class="pm-method-sub">Banco Unión / BNB</div></div><div class="pm-radio"></div></div><div class="pm-method" data-mid="tarjeta" onclick="selectMetodo('tarjeta')"><div class="pm-method-icon">💳</div><div class="pm-method-info"><div class="pm-method-name">Tarjeta</div><div class="pm-method-sub">Visa / Mastercard</div></div><div class="pm-radio"></div></div></div><div class="pm-detail-box" id="pm-detail"><p style="color:var(--text-muted);font-size:.88rem;text-align:center;padding:12px 0">Selecciona un método de pago</p></div><div class="pm-total"><span>Total a pagar</span><strong>Bs 0</strong></div><div class="pm-footer"><button class="btn-ghost" onclick="closeModal('modal-payment')">Cancelar</button><button class="btn-primary" onclick="confirmPayment()">Confirmar pago ✓</button></div></div></div></div>
+<div id="modal-pay-success" class="modal-bg hidden"><div class="modal-card payment-success-card"><div class="psc-anim">🎊</div><h3>¡Pago confirmado!</h3><div class="psc-plan-badge">⭐ Plan activado</div><div class="psc-features"><div class="psc-feat">Acceso inmediato a todas las funciones</div><div class="psc-feat">Juegos y talleres ilimitados</div><div class="psc-feat">Soporte prioritario en español</div></div><p style="font-size:.8rem;color:var(--text-muted);margin-bottom:16px">Referencia: <strong id="psc-ref">REF-XXXXXXX</strong></p><button class="btn-primary full" onclick="closeModal('modal-pay-success');navigateTo('inicio',document.querySelector('[data-mod=inicio]'))">Empezar a disfrutar →</button></div></div>
+
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/gamification.js"></script>
+<script src="js/app.js"></script>
+<script src="js/games.js"></script>
+<script src="js/amistades.js"></script>
+<script src="js/payment.js"></script>
+</body>
+</html>

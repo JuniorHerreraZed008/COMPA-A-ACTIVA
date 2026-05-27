@@ -1,0 +1,443 @@
+/* payment.css — Sistema de pagos y suscripciones */
+
+/* ── MÓDULO PLANES ── */
+.planes-hero {
+  background: linear-gradient(135deg, #1E0845 0%, #4C1D95 50%, #6D28D9 100%);
+  border-radius: var(--radius-xl);
+  padding: 36px 32px;
+  text-align: center;
+  margin-bottom: 28px;
+  position: relative;
+  overflow: hidden;
+}
+.planes-hero::before {
+  content: '';
+  position: absolute;
+  width: 300px; height: 300px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.05);
+  top: -80px; right: -60px;
+}
+.ph-tag {
+  display: inline-block;
+  background: rgba(255,255,255,.18);
+  border: 1px solid rgba(255,255,255,.3);
+  color: #A5F3FC;
+  font-size: .8rem;
+  font-weight: 700;
+  padding: 5px 16px;
+  border-radius: 100px;
+  margin-bottom: 16px;
+  letter-spacing: .04em;
+}
+.planes-hero h2 {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+.planes-hero p {
+  color: rgba(255,255,255,.78);
+  font-size: .95rem;
+  max-width: 500px;
+  margin: 0 auto 20px;
+  line-height: 1.7;
+}
+.billing-toggle {
+  display: inline-flex;
+  background: rgba(255,255,255,.12);
+  border-radius: 100px;
+  padding: 4px;
+  gap: 2px;
+  border: 1px solid rgba(255,255,255,.2);
+}
+.bt-btn {
+  background: transparent;
+  border: none;
+  color: rgba(255,255,255,.7);
+  font-family: var(--font-display);
+  font-size: .85rem;
+  font-weight: 700;
+  padding: 7px 20px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all .2s;
+}
+.bt-btn.active {
+  background: #fff;
+  color: var(--purple-hover);
+}
+
+/* ── GRID DE PLANES ── */
+.planes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 32px;
+}
+.plan-card {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 28px 24px;
+  position: relative;
+  transition: all .25s;
+  display: flex;
+  flex-direction: column;
+}
+.plan-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+.plan-card.featured {
+  border-color: var(--purple);
+  background: linear-gradient(180deg, #F5F3FF 0%, #fff 100%);
+  box-shadow: 0 8px 30px rgba(124,58,237,.2);
+}
+.pc-popular {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, var(--purple), #A78BFA);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: .75rem;
+  font-weight: 800;
+  padding: 5px 18px;
+  border-radius: 100px;
+  white-space: nowrap;
+  letter-spacing: .04em;
+}
+.pc-icon {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+.pc-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.pc-price {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+.pc-price-num {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: var(--text-primary);
+  line-height: 1;
+}
+.plan-card.featured .pc-price-num { color: var(--purple); }
+.pc-price-currency {
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+.pc-period {
+  font-size: .8rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+.pc-usd {
+  font-size: .78rem;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+.pc-desc {
+  font-size: .85rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 20px;
+  flex: 1;
+}
+.pc-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 22px;
+}
+.pc-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: .87rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+.pc-features li .pf-check {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--green-soft);
+  color: var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: .7rem;
+  font-weight: 900;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.pc-features li .pf-x {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: .7rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.pc-features li.disabled { opacity: .5; }
+.btn-plan-cta {
+  width: 100%;
+  padding: 13px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-display);
+  font-size: .95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all .2s;
+  border: 2px solid var(--border);
+  background: transparent;
+  color: var(--text-primary);
+  min-height: 48px;
+}
+.plan-card.featured .btn-plan-cta {
+  background: var(--purple);
+  color: #fff;
+  border-color: var(--purple);
+  box-shadow: 0 6px 20px rgba(124,58,237,.35);
+}
+.plan-card.featured .btn-plan-cta:hover { background: var(--purple-hover); }
+.btn-plan-cta:not(.featured .btn-plan-cta):hover { border-color: var(--purple); color: var(--purple); background: var(--purple-soft); }
+
+/* ── MÉTODOS DE PAGO ── */
+.pago-empresa-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  margin-bottom: 20px;
+}
+.pes-header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+.pes-icon { font-size: 2rem; }
+.pes-header h3 { font-family: var(--font-display); font-size: 1.1rem; font-weight: 800; color: var(--text-primary); }
+.pes-header p { font-size: .85rem; color: var(--text-secondary); margin-top: 2px; }
+.empleo-prices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.ep-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  text-align: center;
+  transition: all .2s;
+  cursor: pointer;
+}
+.ep-card:hover { border-color: var(--purple); background: var(--purple-soft); }
+.ep-icon { font-size: 1.5rem; margin-bottom: 8px; }
+.ep-name { font-family: var(--font-display); font-size: .88rem; font-weight: 700; color: var(--text-primary); margin-bottom: 4px; }
+.ep-price { font-family: var(--font-display); font-size: 1.1rem; font-weight: 900; color: var(--green); margin-bottom: 4px; }
+.ep-desc { font-size: .75rem; color: var(--text-muted); line-height: 1.4; }
+
+/* ── MODAL DE PAGO ── */
+.payment-modal-card {
+  max-width: 520px;
+  text-align: left;
+  padding: 0;
+  overflow: hidden;
+}
+.pm-header {
+  background: linear-gradient(135deg, #4C1D95, #7C3AED);
+  padding: 24px 28px;
+  color: #fff;
+}
+.pm-header h3 { font-family: var(--font-display); font-size: 1.2rem; font-weight: 800; margin-bottom: 4px; }
+.pm-header p { font-size: .85rem; opacity: .8; }
+.pm-body { padding: 24px 28px; }
+.pm-plan-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--purple-soft);
+  border: 1px solid #DDD6FE;
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  margin-bottom: 22px;
+}
+.pm-plan-name { font-family: var(--font-display); font-weight: 700; color: var(--purple-hover); font-size: .95rem; }
+.pm-plan-price { font-family: var(--font-display); font-weight: 900; color: var(--purple); font-size: 1.1rem; }
+
+/* Métodos de pago */
+.pm-methods-label {
+  font-size: .82rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  margin-bottom: 12px;
+}
+.pm-methods { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 22px; }
+.pm-method {
+  border: 2px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 12px;
+  cursor: pointer;
+  transition: all .18s;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--surface);
+}
+.pm-method:hover { border-color: var(--purple); background: var(--purple-soft); }
+.pm-method.selected { border-color: var(--purple); background: var(--purple-soft); }
+.pm-method-icon { font-size: 1.5rem; flex-shrink: 0; }
+.pm-method-info { flex: 1; min-width: 0; }
+.pm-method-name { font-family: var(--font-display); font-size: .85rem; font-weight: 700; color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pm-method-sub { font-size: .72rem; color: var(--text-muted); }
+.pm-method .pm-radio {
+  width: 18px; height: 18px; border-radius: 50%;
+  border: 2px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; transition: all .18s;
+}
+.pm-method.selected .pm-radio { border-color: var(--purple); }
+.pm-method.selected .pm-radio::after {
+  content: ''; width: 8px; height: 8px;
+  border-radius: 50%; background: var(--purple);
+}
+
+/* Detalles del método seleccionado */
+.pm-detail-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  margin-bottom: 20px;
+  min-height: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.pm-field { display: flex; flex-direction: column; gap: 5px; }
+.pm-field label { font-size: .82rem; font-weight: 600; color: var(--text-secondary); }
+.pm-field input {
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font-size: .92rem;
+  outline: none;
+  background: var(--surface);
+  color: var(--text-primary);
+  transition: border-color .18s;
+  font-family: var(--font-body);
+}
+.pm-field input:focus { border-color: var(--border-focus); }
+.qr-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+}
+.qr-code {
+  width: 130px; height: 130px;
+  background: #fff;
+  border: 3px solid var(--border);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.qr-inner {
+  display: grid;
+  grid-template-columns: repeat(10,1fr);
+  gap: 1.5px;
+  padding: 10px;
+  width: 100%; height: 100%;
+}
+.qr-cell { background: #111; border-radius: 1px; }
+.qr-cell.w { background: #fff; }
+.qr-label { font-size: .8rem; color: var(--text-muted); text-align: center; line-height: 1.5; }
+.bank-info { display: flex; flex-direction: column; gap: 8px; }
+.bi-row { display: flex; align-items: center; justify-content: space-between; font-size: .85rem; }
+.bi-lbl { color: var(--text-muted); }
+.bi-val { font-weight: 700; color: var(--text-primary); }
+.pm-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: .95rem;
+  margin-bottom: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.pm-total strong { font-family: var(--font-display); font-size: 1.2rem; color: var(--green); }
+.pm-footer { display: flex; gap: 10px; }
+.pm-footer .btn-ghost { flex: 1; }
+.pm-footer .btn-primary { flex: 2; }
+
+/* ── CONFIRMACIÓN ── */
+.payment-success-card {
+  max-width: 440px;
+  text-align: center;
+}
+.psc-anim { font-size: 3.5rem; margin-bottom: 16px; animation: popIn .5s cubic-bezier(.34,1.56,.64,1); }
+.psc-plan-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--green-soft);
+  border: 1px solid var(--green);
+  color: var(--green);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: .88rem;
+  padding: 7px 18px;
+  border-radius: 100px;
+  margin: 12px 0;
+}
+.psc-features {
+  background: var(--bg);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  text-align: left;
+  margin: 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.psc-feat { display: flex; align-items: center; gap: 10px; font-size: .88rem; color: var(--text-secondary); }
+.psc-feat::before { content: '✓'; color: var(--green); font-weight: 900; }
+
+/* RESPONSIVO DE PLANES */
+@media (max-width: 767px) {
+  .planes-grid { grid-template-columns: 1fr; gap: 14px; }
+  .plan-card { padding: 22px 18px; }
+  .planes-hero { padding: 24px 18px; }
+  .planes-hero h2 { font-size: 1.5rem; }
+  .empleo-prices { grid-template-columns: 1fr; gap: 10px; }
+  .pm-methods { grid-template-columns: 1fr; }
+  .payment-modal-card { max-width: 100%; }
+  .pm-body { padding: 18px 18px; }
+  .pm-header { padding: 20px 18px; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .planes-grid { grid-template-columns: repeat(2, 1fr); }
+  .empleo-prices { grid-template-columns: repeat(2, 1fr); }
+}

@@ -1,0 +1,90 @@
+/* register.css — Pantalla de registro y login */
+
+/* ── REGISTRO ── */
+#screen-register{background:#F4F4F6}
+.reg-topbar{background:#fff;border-bottom:1px solid var(--border);padding:0 28px;height:58px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;box-shadow:var(--shadow-xs)}
+.reg-brand{display:flex;align-items:center;gap:10px}
+.reg-brand-logo{width:34px;height:34px;background:linear-gradient(135deg,#7C3AED,#4ADE80);border-radius:9px;display:flex;align-items:center;justify-content:center}
+.reg-brand-logo svg{width:22px;height:22px}
+.reg-brand-name{font-family:var(--font-display);font-size:.88rem;font-weight:900;color:var(--purple);letter-spacing:.05em}
+.reg-back{display:flex;align-items:center;gap:6px;background:none;border:1px solid var(--border);border-radius:var(--radius-sm);padding:7px 14px;font-size:.82rem;font-weight:600;color:var(--text-secondary);cursor:pointer;transition:all .18s;font-family:var(--font-body)}
+.reg-back:hover{border-color:var(--purple);color:var(--purple)}
+.reg-back svg{width:14px;height:14px}
+.reg-body{flex:1;display:flex;align-items:flex-start;justify-content:center;padding:36px 24px 56px;gap:28px;overflow-y:auto}
+.reg-sidebar{width:280px;flex-shrink:0;position:sticky;top:16px}
+.rcs-list{display:flex;flex-direction:column}
+.rcs-item{display:flex;align-items:flex-start;gap:14px;padding:15px 0;position:relative}
+.rcs-item:not(:last-child)::after{content:'';position:absolute;left:15px;top:44px;width:2px;height:calc(100% - 28px);background:var(--border);border-radius:2px}
+.rcs-item.done:not(:last-child)::after{background:var(--green)}
+.rcs-item.active:not(:last-child)::after{background:linear-gradient(to bottom,var(--purple),var(--border))}
+.rcs-num{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:.8rem;font-weight:800;flex-shrink:0;background:var(--border);color:var(--text-muted);transition:all .3s;border:2px solid transparent}
+.rcs-item.done .rcs-num{background:var(--green);color:#fff;border-color:var(--green)}
+.rcs-item.active .rcs-num{background:var(--purple);color:#fff;border-color:var(--purple);box-shadow:0 0 0 4px rgba(124,58,237,.15)}
+.rcs-info{padding-top:5px}
+.rcs-title{font-family:var(--font-display);font-size:.88rem;font-weight:700;color:var(--text-muted);margin-bottom:2px}
+.rcs-desc{font-size:.76rem;color:var(--text-muted);line-height:1.4}
+.rcs-item.active .rcs-title{color:var(--purple);font-weight:800}
+.rcs-item.done .rcs-title{color:var(--green)}
+.reg-note{background:linear-gradient(135deg,#F5F3FF,#EDE9FE);border:1px solid #DDD6FE;border-radius:var(--radius-lg);padding:16px 18px;margin-top:20px}
+.reg-note-lbl{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--purple);margin-bottom:6px}
+.reg-note p{font-size:.8rem;color:var(--text-secondary);line-height:1.65}
+.reg-card{background:#fff;border-radius:20px;border:1px solid var(--border);box-shadow:0 4px 24px rgba(0,0,0,.08);width:100%;max-width:520px;overflow:hidden;flex-shrink:0}
+.reg-card-head{background:linear-gradient(135deg,#4C1D95,#7C3AED);padding:26px 30px;color:#fff}
+.rch-tag{display:inline-block;background:rgba(255,255,255,.2);border-radius:100px;padding:4px 14px;font-size:.73rem;font-weight:700;margin-bottom:10px}
+.reg-card-head h2{font-family:var(--font-display);font-size:1.25rem;font-weight:800;margin-bottom:4px}
+.reg-card-head p{font-size:.83rem;opacity:.78}
+.reg-card-body{padding:28px 30px}
+.reg-form-step{display:none;flex-direction:column;gap:17px;animation:fadeUp .28s ease}
+.reg-form-step.active{display:flex}
+
+/* ── LOGIN ── */
+#screen-login{background:#F4F4F6}
+.login-wrap{width:100%;max-width:420px}
+.login-logo-area{text-align:center;margin-bottom:24px}
+.lla-ico{width:60px;height:60px;background:linear-gradient(135deg,#7C3AED,#4ADE80);border-radius:18px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;box-shadow:0 8px 24px rgba(124,58,237,.3)}
+.lla-ico svg{width:38px;height:38px}
+.lla-name{font-family:var(--font-display);font-size:1.15rem;font-weight:900;color:var(--purple);letter-spacing:.05em}
+.lla-sub{font-size:.82rem;color:var(--text-muted);margin-top:4px}
+.login-card{background:#fff;border-radius:20px;border:1px solid var(--border);box-shadow:0 8px 32px rgba(0,0,0,.1);padding:34px 30px}
+.login-card h2{font-family:var(--font-display);font-size:1.3rem;font-weight:800;color:var(--text-primary);margin-bottom:3px}
+.login-sub{font-size:.87rem;color:var(--text-muted);margin-bottom:22px}
+.login-meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.login-links{display:flex;align-items:center;justify-content:center;gap:20px;margin-top:20px;flex-wrap:wrap}
+.login-links a,.login-links button{font-size:.82rem;color:var(--text-muted);text-decoration:none;transition:color .18s;background:none;border:none;cursor:pointer;font-family:var(--font-body);padding:0}
+.login-links a:hover,.login-links button:hover{color:var(--purple)}
+
+/* ── CAMPOS COMUNES ── */
+.field{display:flex;flex-direction:column;gap:5px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-size:.85rem;font-weight:600;color:var(--text-secondary)}
+label sup{color:var(--red);font-size:.8rem}
+.input-box{position:relative;display:flex;align-items:center}
+.fi{position:absolute;left:13px;width:17px;height:17px;color:var(--text-muted);pointer-events:none;flex-shrink:0}
+.input-box input,.input-box select{width:100%;padding:12px 13px 12px 40px;border:2px solid var(--border);border-radius:var(--radius-md);font-size:.95rem;color:var(--text-primary);background:var(--surface);transition:border-color .18s,box-shadow .18s;appearance:none;outline:none;font-family:var(--font-body);min-height:var(--touch-target)}
+.input-box input:focus,.input-box select:focus{border-color:var(--border-focus);box-shadow:0 0 0 3px rgba(124,58,237,.12)}
+.input-box input.err{border-color:var(--red)}
+.input-box.sel::after{content:'▾';position:absolute;right:13px;color:var(--text-muted);pointer-events:none;font-size:.85rem}
+.eye-btn{position:absolute;right:12px;background:none;border:none;cursor:pointer;color:var(--text-muted);padding:6px;display:flex;align-items:center;opacity:.65;transition:opacity .18s}
+.eye-btn:hover{opacity:1}
+.eye-btn svg{width:17px;height:17px}
+.fhint{font-size:.8rem;color:var(--text-muted);line-height:1.4}
+.fhint.ok{color:var(--green)}.fhint.err{color:var(--red)}
+.pw-bar{height:4px;background:var(--border);border-radius:2px;overflow:hidden}
+.pw-fill{height:100%;width:0%;border-radius:2px;transition:width .4s ease,background .3s}
+.chk-group{display:flex;flex-direction:column;gap:6px;background:var(--bg);border:1px solid var(--border);border-radius:var(--radius-md);padding:14px 16px}
+.chk-label{display:flex;align-items:flex-start;gap:12px;font-size:.88rem;color:var(--text-secondary);line-height:1.55;cursor:pointer;padding:3px 0}
+.chk-label input[type="checkbox"]{width:20px;height:20px;min-width:20px;border-radius:5px;cursor:pointer;accent-color:var(--purple);flex-shrink:0;margin-top:1px;-webkit-appearance:checkbox!important;appearance:checkbox!important}
+.tlink{color:var(--purple);font-weight:600}.tlink:hover{text-decoration:underline}
+.btn-pair{display:flex;gap:12px}
+.btn-pair .btn-ghost{flex:1}.btn-pair .btn-primary{flex:2}
+.divider-line{display:flex;align-items:center;gap:12px;color:var(--text-muted);font-size:.82rem;margin:6px 0}
+.divider-line::before,.divider-line::after{content:'';flex:1;height:1px;background:var(--border)}
+.switch-link{text-align:center;font-size:.88rem;color:var(--text-muted);margin-top:14px}
+.switch-link a{color:var(--purple);font-weight:600}
+.switch-link a:hover{text-decoration:underline}
+#username-status.ok{color:var(--green)}
+#username-status.err{color:var(--red)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:860px){.reg-sidebar{display:none}.reg-body{padding:20px 16px 40px}.reg-card{max-width:100%}.reg-card-body,.reg-card-head{padding:22px 20px}.field-row{grid-template-columns:1fr}}
+@media(max-width:480px){.login-card{padding:26px 20px}}
